@@ -1,0 +1,53 @@
+{
+  "Category": "2508",
+  "Description": [
+    "The best Audi you'll find anywhere!"
+  ],
+  "StartPrice": "69.00",
+  "ReservePrice": "69.00",
+  "Duration": "Three",
+  "Pickup": "Forbid",
+  "IsBrandNew": "true",
+  "ShippingOptions": [
+    {
+      "Type": "Custom",
+      "Price": "40.0",
+      "Method": "Courier NZ Wide"
+    }
+  ],
+  "PaymentMethods": [
+    1
+  ],
+  "Attributes": [
+
+    {
+      "Name": "BikeApproximateValue",
+      "Value": "500"
+    },
+    {
+      "Name": "EngineSize",
+      "Value": "4500"
+    },
+    {
+      "Name": "Kilometres",
+      "Value": "10000"
+    },
+    {
+      "Name": "BikeMake",
+      "Value": "Keeway"
+    },
+    {
+      "Name": "BikeModel",
+      "Value": "K1200S"
+    },
+    {
+      "Name": "OnRoadCosts",
+      "Value": "True"
+    },
+    {
+      "Name": "Year",
+      "Value": "2006"
+    }
+
+  ]
+}

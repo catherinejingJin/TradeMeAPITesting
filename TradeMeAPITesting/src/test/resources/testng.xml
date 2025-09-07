@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="API Test Suite" verbose="1">
+    <test name="Listings API Tests">
+        <classes>
+            <class name="Tests.Json.ListItemTests.ListGeneralItem"/>
+            <class name="Tests.Json.ListItemTests.ListItemJsonFileTest"/>
+            <class name="Tests.Json.RetrieveLatestListingsTests.VerifyDifferentBuyMethodTest"/>
+            <class name="Tests.Json.RetrieveLatestListingsTests.VerifyDifferentConditionsTest"/>
+            <class name="Tests.XML.ListAnItemXMLTest.ListAnItemXMLTest"/>
+            <class name="Tests.XML.RetrieveLatestListingXMLTest.RetrieveLatestListingXML"/>
+        </classes>
+    </test>
+</suite>
